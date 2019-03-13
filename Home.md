@@ -6,6 +6,8 @@ A .Net Calculator/Converter for Astronomy Data
 
 2017 VS project for C#
 
+<img src="https://github.com/dcorrin/AstronomyCalculator/blob/master/ScreenShot1.JPG" width="393" height="451" alt="Example1">
 
+<img src="https://github.com/dcorrin/AstronomyCalculator/blob/master/ScreenShot2.JPG" width="393" height="451" alt="Example2">
 
 Work to be done - make calculator more robust and normalize the included data.
